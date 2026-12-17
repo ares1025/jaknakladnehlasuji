@@ -55,7 +55,8 @@
           },
           "hlasy": {
             "type": "object",
-            "additionalProperties": { "enum": ["P", "X", "Z", "H", "N"] }
+            "additionalProperties": { "description": "P pro, X proti, Z zdržel se, H nehlasoval, N nepřítomen, U z dostupných materiálů nezjištěno.",
+            "enum": ["P", "X", "Z", "H", "N", "U"] }
           },
           "shrnuti": { "type": "string" },
           "podkladUrl": { "type": "string", "format": "uri" },
