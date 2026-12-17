@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/ares1025/jaknakladnehlasuji/schema/zasedani.schema.json",
+  "title": "Zasedání zastupitelstva",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "cislo", "obdobi", "datum", "misto", "pritomnost", "hlasovani"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}(-[a-z0-9]+)?$" },
+    "cislo": { "type": "integer", "minimum": 1 },
+    "obdobi": { "type": "string", "pattern": "^\\d{4}-\\d{4}$" },
+    "datum": { "type": "string", "format": "date" },
+    "nazev": { "type": "string" },
+    "misto": { "type": "string", "minLength": 1 },
+    "youtube": { "type": "string", "format": "uri" },
+    "videoPosun": { "type": "integer" },
+    "zapisPdf": { "type": "string", "format": "uri" },
+    "podkladyUrl": { "type": "string", "format": "uri" },
+    "body": {
+      "description": "Názvy bodů programu podle označení bodu (stejně jako pole bod u hlasování).",
+      "type": "object",
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "pritomnost": {
+      "type": "object",
+      "additionalProperties": { "enum": ["pritomen", "distancne", "omluven", "neomluven"] }
+    },
+    "hlasovani": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["cislo", "cas", "bod", "predmet", "predkladatel", "tajne", "uredni"],
+        "properties": {
+          "cislo": { "type": "integer", "minimum": 1 },
+          "cas": { "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^\\d{1,2}:\\d{2}:\\d{2}$" }] },
+          "bod": { "type": "string", "minLength": 1 },
+          "predmet": { "type": "string", "minLength": 1 },
+          "predkladatel": { "type": "string", "minLength": 1 },
+          "tajne": { "type": "boolean" },
+          "uredni": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["cislo", "pro", "proti", "zdrzeli", "vysledek"],
+            "properties": {
+              "cislo": { "type": ["integer", "null"] },
+              "pro": { "type": "integer", "minimum": 0 },
+              "proti": { "type": "integer", "minimum": 0 },
+              "zdrzeli": { "type": "integer", "minimum": 0 },
+              "nehlasovalo": { "type": "integer", "minimum": 0 },
+              "vysledek": { "enum": ["prijato", "neprijato"] }
+            }
+          },
+          "hlasy": {
+            "type": "object",
+            "additionalProperties": { "enum": ["P", "X", "Z", "H", "N"] }
+          },
+          "shrnuti": { "type": "string" },
+          "podkladUrl": { "type": "string", "format": "uri" },
+          "diskuze": { "type": "array", "items": { "type": "string" } },
+          "zhodnoceni": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text", "autor", "datum"],
+            "properties": {
+              "text": { "type": "string", "minLength": 1 },
+              "autor": { "type": "string", "minLength": 1 },
+              "datum": { "type": "string", "format": "date" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

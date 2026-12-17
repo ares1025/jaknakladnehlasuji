@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/ares1025/jaknakladnehlasuji/schema/obdobi.schema.json",
+  "title": "Zastupitelé volebního období",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["obdobi", "pocetMandatu", "zastupitele"],
+  "definitions": {
+    "skupina": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nazev"],
+      "properties": {
+        "nazev": { "type": "string", "minLength": 1 },
+        "zkratka": { "type": "string" },
+        "barva": { "type": "string", "description": "CSS barva štítku, např. #0f5ea8" }
+      }
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "obdobi": { "type": "string", "pattern": "^\\d{4}-\\d{4}$", "description": "Např. 2026-2030" },
+    "pocetMandatu": { "type": "integer", "minimum": 1 },
+    "kluby": {
+      "type": "array",
+      "description": "Kluby v pořadí, ve kterém se mají zobrazovat",
+      "items": { "$ref": "#/definitions/skupina" }
+    },
+    "strany": {
+      "type": "array",
+      "description": "Politické strany a hnutí, jejichž členy jsou zastupitelé, v pořadí zobrazení",
+      "items": { "$ref": "#/definitions/skupina" }
+    },
+    "zastupitele": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "jmeno", "funkce", "klub", "od", "do"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "jmeno": { "type": "string", "minLength": 1 },
+          "funkce": { "type": "string", "minLength": 1 },
+          "klub": { "type": ["string", "null"] },
+          "strana": { "type": ["string", "null"], "description": "Členství v politické straně; null = nestraník, pole chybí = nezjištěno" },
+          "od": { "type": "string", "format": "date" },
+          "do": { "type": ["string", "null"], "format": "date" }
+        }
+      }
+    }
+  }
+}

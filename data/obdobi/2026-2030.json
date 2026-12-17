@@ -1,0 +1,360 @@
+{
+  "$schema": "../../schema/obdobi.schema.json",
+  "obdobi": "2026-2030",
+  "pocetMandatu": 33,
+  "kluby": [
+    {
+      "nazev": "Volba pro Kladno",
+      "zkratka": "VpK",
+      "barva": "#6aa842"
+    },
+    {
+      "nazev": "Kladeňáci",
+      "zkratka": "KLA",
+      "barva": "#CF5E2E"
+    },
+    {
+      "nazev": "ANO",
+      "barva": "#261060"
+    },
+    {
+      "nazev": "ODS",
+      "barva": "#1565c0"
+    },
+    {
+      "nazev": "Unie pro sport a zdraví",
+      "zkratka": "USZ",
+      "barva": "#00897b"
+    }
+  ],
+  "strany": [
+    {
+      "nazev": "ANO",
+      "barva": "#261060"
+    },
+    {
+      "nazev": "ODS",
+      "barva": "#1565c0"
+    },
+    {
+      "nazev": "Volba pro Kladno",
+      "zkratka": "VpK",
+      "barva": "#6aa842"
+    },
+    {
+      "nazev": "STAN",
+      "barva": "#e5007d"
+    },
+    {
+      "nazev": "Piráti",
+      "barva": "#000000"
+    },
+    {
+      "nazev": "KDU-ČSL",
+      "barva": "#f2b600"
+    },
+    {
+      "nazev": "Zelení",
+      "barva": "#2e7d32"
+    }
+  ],
+  "zastupitele": [
+    {
+      "id": "baroch",
+      "jmeno": "Bc. Martin Baroch",
+      "funkce": "zastupitel",
+      "klub": "Unie pro sport a zdraví",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "bejcek",
+      "jmeno": "Ing. Jan Bejček",
+      "funkce": "zastupitel",
+      "klub": "Kladeňáci",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "belohradska",
+      "jmeno": "Mgr. Tereza Bělohradská",
+      "funkce": "zastupitelka",
+      "klub": "Kladeňáci",
+      "strana": "STAN",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "bures",
+      "jmeno": "Mgr. Ing. František Bureš",
+      "funkce": "Statutární náměstek primátora a zastupitel",
+      "klub": "ANO",
+      "strana": "ANO",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "castova",
+      "jmeno": "Mgr. Barbora Částová",
+      "funkce": "zastupitelka",
+      "klub": "Kladeňáci",
+      "strana": "Piráti",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "draskovicova",
+      "jmeno": "MUDr. Danuše Draškovičová",
+      "funkce": "zastupitelka a radní pro sociální věci",
+      "klub": "ANO",
+      "strana": "ANO",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "draxler",
+      "jmeno": "Martin Draxler",
+      "funkce": "zastupitel",
+      "klub": "ANO",
+      "strana": "ANO",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "drnec",
+      "jmeno": "Ing. Petr Drnec",
+      "funkce": "zastupitel",
+      "klub": "ODS",
+      "strana": "ODS",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "foldesova",
+      "jmeno": "MUDr. Jana Földesová",
+      "funkce": "zastupitelka",
+      "klub": "Unie pro sport a zdraví",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "gamanova",
+      "jmeno": "Ing. arch. Anna Gamanová",
+      "funkce": "zastupitelka",
+      "klub": "Kladeňáci",
+      "strana": "STAN",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "havlujova",
+      "jmeno": "Mgr. et Mgr. Gabriela Havlůjová",
+      "funkce": "zastupitelka",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "hazlinsky",
+      "jmeno": "Ing. Michal Hažlinský",
+      "funkce": "zastupitel",
+      "klub": "Kladeňáci",
+      "strana": "Piráti",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "hladuvka",
+      "jmeno": "Ing. Martin Hladůvka",
+      "funkce": "zastupitel",
+      "klub": "Kladeňáci",
+      "strana": "STAN",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "homer",
+      "jmeno": "MUDr. David Homer",
+      "funkce": "zastupitel a radní",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "hyrsova",
+      "jmeno": "Soňa Hyršová",
+      "funkce": "zastupitelka",
+      "klub": "Kladeňáci",
+      "strana": "KDU-ČSL",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "kadlec",
+      "jmeno": "Ing. Tomáš Kadlec, MBA",
+      "funkce": "zastupitel a radní",
+      "klub": "ANO",
+      "strana": "ANO",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "klesnil",
+      "jmeno": "Jiří Klesnil",
+      "funkce": "zastupitel",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "kodera",
+      "jmeno": "Ing. Martin Kodera",
+      "funkce": "zastupitel",
+      "klub": "Kladeňáci",
+      "strana": "Piráti",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "kraus",
+      "jmeno": "Mgr. Pavel Kraus",
+      "funkce": "zastupitel",
+      "klub": "Kladeňáci",
+      "strana": "Zelení",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "krulis",
+      "jmeno": "Jan Kruliš",
+      "funkce": "zastupitel",
+      "klub": "ODS",
+      "strana": "ODS",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "kucerova",
+      "jmeno": "Ing. Věra Kučerová",
+      "funkce": "zastupitelka",
+      "klub": "Volba pro Kladno",
+      "strana": "Volba pro Kladno",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "malcova",
+      "jmeno": "MUDr. Marcela Malcová",
+      "funkce": "zastupitelka",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "michal",
+      "jmeno": "Petr Michal",
+      "funkce": "zastupitel",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "muzik",
+      "jmeno": "Ing. Přemysl Mužík",
+      "funkce": "zastupitel",
+      "klub": "Volba pro Kladno",
+      "strana": "Volba pro Kladno",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "pesta",
+      "jmeno": "Ing. Robert Pešta",
+      "funkce": "zastupitel",
+      "klub": "Kladeňáci",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "rys",
+      "jmeno": "Ing. arch. Ondřej Rys",
+      "funkce": "zastupitel",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "stransky",
+      "jmeno": "Mgr. Leoš Stránský",
+      "funkce": "zastupitel",
+      "klub": "ODS",
+      "strana": "ODS",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "ullrych",
+      "jmeno": "MUDr. Petr Ullrych",
+      "funkce": "zastupitel",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "vacek",
+      "jmeno": "Mgr. Miroslav Vacek",
+      "funkce": "zastupitel",
+      "klub": "ANO",
+      "strana": "ANO",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "vejvoda",
+      "jmeno": "Martin Vejvoda",
+      "funkce": "zastupitel",
+      "klub": "Volba pro Kladno",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "vetrovec",
+      "jmeno": "Ing. Radek Větrovec",
+      "funkce": "zastupitel",
+      "klub": "ODS",
+      "strana": "ODS",
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "vobornik-maskova",
+      "jmeno": "Mgr. Markéta Voborník Mašková",
+      "funkce": "zastupitelka",
+      "klub": "Kladeňáci",
+      "strana": null,
+      "od": "2026-10-10",
+      "do": null
+    },
+    {
+      "id": "volf",
+      "jmeno": "Mgr. Milan Volf",
+      "funkce": "Primátor a zastupitel",
+      "klub": "Volba pro Kladno",
+      "strana": "Volba pro Kladno",
+      "od": "2026-10-10",
+      "do": null
+    }
+  ]
+}
